@@ -1,0 +1,13 @@
+{
+  "name": "web-app",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "The web client. It installs the shared tax table rather than copying it.",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "dependencies": {
+    "@lemonheadhs-rehearsal/shared-tax-table": "^0.1.0"
+  }
+}
