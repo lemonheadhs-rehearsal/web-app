@@ -1,0 +1,21 @@
+{
+  "name": "@lemonheadhs-rehearsal/shared-tax-table",
+  "version": "0.1.0",
+  "description": "The tax rate table, shared across repositories.",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.2"
+  }
+}
